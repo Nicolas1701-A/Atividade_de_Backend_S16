@@ -1,0 +1,11 @@
+# Ignorar o ambiente virtual completo (Arquivos Locais)
+venv/
+.venv/
+env/
+
+# Ignorar arquivos de configuração do Flask/Variáveis de Ambiente
+.env
+
+# Ignorar pastas geradas pelo próprio Python
+__pycache__/
+*.pyc
